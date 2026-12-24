@@ -1,5 +1,9 @@
 # Skipper Weather Study Guide (unofficial)
 
+<a href="https://apps.apple.com/app/id6838508688"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="40"></a>
+
+Website: [meltemiapps.co.uk/skipper-weather](https://meltemiapps.co.uk/skipper-weather/)
+
 An open-source iPhone and iPad app for learning marine weather at skipper level: pressure and wind, fronts, clouds, fog, sea breezes, Beaufort and sea state, forecast terminology and weather for passage planning.
 
 > **Unofficial.** This app is not affiliated with, endorsed by, sponsored by or associated with the Royal Yachting Association (RYA) or any other sailing organisation, training centre, examining body or meteorological service. The author is not a certified instructor.
